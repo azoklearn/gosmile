@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import { gsap, MOTION_OK } from '../lib/gsap'
-import { about, site } from '../config/site'
+import { about } from '../config/site'
 import SectionHeading from './ui/SectionHeading'
 import RevealText from './ui/RevealText'
 import { scrollToSection } from '../lib/lenis'
@@ -57,15 +57,6 @@ export default function About() {
                 loading="lazy"
                 className="about-img aspect-square w-full scale-110 object-cover will-change-transform"
               />
-            </div>
-            {/* Badge semaine de prépa */}
-            <div className="absolute -right-3 top-6 bg-ink px-4 py-3 shadow-card sm:-right-5">
-              <span className="block font-display text-2xl leading-none text-volt">
-                S{site.currentWeek}
-              </span>
-              <span className="mt-1 block text-[10px] font-bold uppercase tracking-[0.2em] text-bone/70">
-                / {site.totalWeeks} — Hyrox PRO
-              </span>
             </div>
           </motion.div>
 

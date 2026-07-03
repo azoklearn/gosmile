@@ -240,7 +240,7 @@ export default function Contact() {
                       {contact.cta}
                     </motion.button>
                     <p className="mt-3 text-center text-xs text-steel">
-                      Réponse sous 24 h — appel de 20 min, gratuit et sans engagement.
+                      Réponse sous 24 h. Appel de 20 min, gratuit et sans engagement.
                     </p>
                   </div>
                 </motion.form>

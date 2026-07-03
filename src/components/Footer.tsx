@@ -13,7 +13,7 @@ export default function Footer() {
               <span className="text-volt">COACHING</span>
             </p>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-bone/60">
-              Coach sportif à {site.city}. Force, cardio, nutrition, mental — une méthode, tous les
+              Coach sportif à {site.city}. Force, cardio, nutrition, mental : une méthode, tous les
               objectifs.
             </p>
           </div>
@@ -50,7 +50,7 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col gap-3 border-t border-bone/10 pt-8 text-xs text-bone/40 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {site.name} — {site.city}
+            © {new Date().getFullYear()} {site.name}, {site.city}
           </p>
           <div className="flex items-center gap-6">
             <a href="#" className="transition-colors hover:text-bone">

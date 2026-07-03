@@ -4,14 +4,12 @@ type IconProps = {
 }
 
 const paths: Record<string, JSX.Element> = {
-  hyrox: (
-    // Sled / traîneau
+  weightloss: (
+    // Balance / suivi de poids, flèche descendante
     <>
-      <path d="M3 17h18" />
-      <path d="M5 17V9h6l3 4h5v4" />
-      <path d="M8 9V5h3" />
-      <circle cx="7" cy="20" r="1" />
-      <circle cx="17" cy="20" r="1" />
+      <path d="M4 20h16" />
+      <path d="M6 20V9a6 6 0 0 1 12 0v11" />
+      <path d="M9 12l3 3 3-5" />
     </>
   ),
   running: (

@@ -96,19 +96,6 @@ export default function Hero() {
 
       <div className="relative z-10 flex h-full flex-col justify-end px-5 pb-16 sm:px-8 lg:px-12">
         <div className="mx-auto w-full max-w-7xl">
-          {/* Badge preuve sociale */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.9, duration: 0.6, ease: 'easeOut' }}
-            className="mb-6 inline-flex items-center gap-2.5 border border-bone/25 bg-ink/40 px-4 py-2 backdrop-blur-sm"
-          >
-            <span className="pulse-dot inline-block h-2 w-2 rounded-full bg-volt" aria-hidden="true" />
-            <span className="text-xs font-medium uppercase tracking-[0.18em] text-bone sm:text-sm">
-              {hero.badge}
-            </span>
-          </motion.div>
-
           {/* Titre géant animé, lettre par lettre */}
           <h1 className="font-display uppercase leading-[0.9] tracking-tight text-bone">
             <span className="sr-only">{hero.titleA11y}</span>
@@ -165,7 +152,6 @@ export default function Hero() {
         className="absolute bottom-5 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-2 md:flex"
         aria-hidden="true"
       >
-        <span className="text-[10px] uppercase tracking-[0.3em] text-bone/50">Scroll</span>
         <span className="block h-8 w-px bg-gradient-to-b from-volt to-transparent" />
       </motion.div>
     </section>

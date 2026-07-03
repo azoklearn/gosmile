@@ -4,13 +4,8 @@ import { gsap, ScrollTrigger } from './lib/gsap'
 import { setLenis } from './lib/lenis'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import Marquee from './components/Marquee'
-import Method from './components/Method'
 import About from './components/About'
 import Offers from './components/Offers'
-import Sessions from './components/Sessions'
-import Journal from './components/Journal'
-import Podcast from './components/Podcast'
 import Testimonials from './components/Testimonials'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
@@ -40,15 +35,9 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
-        <Marquee />
-        <Method />
         <About />
         <Offers />
-        <Sessions />
-        <Journal />
-        <Podcast />
         <Testimonials />
-        <Marquee reverse />
         <Contact />
       </main>
       <Footer />

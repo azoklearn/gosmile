@@ -33,7 +33,7 @@ export default function Navbar() {
           className={`font-display text-sm uppercase tracking-tight transition-colors sm:text-base ${
             light ? 'text-bone' : 'text-ink'
           } ${open ? 'relative z-50 text-bone' : ''}`}
-          aria-label="Retour en haut — Go Smile Coaching"
+          aria-label="Retour en haut du site Go Smile Coaching"
         >
           GO<span className="text-volt">·</span>SMILE
         </button>
@@ -127,7 +127,7 @@ export default function Navbar() {
               transition={{ delay: 0.55 }}
               className="mt-12 text-sm text-bone/50"
             >
-              {site.name} — {site.city}
+              {site.name}, {site.city}
             </motion.p>
           </motion.div>
         )}
